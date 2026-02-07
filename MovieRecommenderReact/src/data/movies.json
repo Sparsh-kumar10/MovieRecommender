@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "Avatar",
+    "tmdbId": 19995,
+    "features": [0.8, 0.3, 0.9, 0.7, 0.2, 0.6, 0.5, 0.8]
+  },
+  {
+    "id": 2,
+    "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "tmdbId": 58,
+    "features": [0.7, 0.8, 0.4, 0.6, 0.9, 0.3, 0.7, 0.5]
+  },
+  {
+    "id": 3,
+    "title": "Spectre",
+    "tmdbId": 206647,
+    "features": [0.6, 0.9, 0.7, 0.8, 0.4, 0.5, 0.8, 0.3]
+  },
+  {
+    "id": 4,
+    "title": "The Dark Knight Rises",
+    "tmdbId": 49026,
+    "features": [0.5, 0.7, 0.8, 0.9, 0.3, 0.4, 0.6, 0.7]
+  },
+  {
+    "id": 5,
+    "title": "Star Wars",
+    "tmdbId": 11,
+    "features": [0.9, 0.4, 0.6, 0.5, 0.8, 0.7, 0.2, 0.9]
+  },
+  {
+    "id": 6,
+    "title": "John Carter",
+    "tmdbId": 49529,
+    "features": [0.4, 0.6, 0.5, 0.3, 0.7, 0.8, 0.9, 0.2]
+  },
+  {
+    "id": 7,
+    "title": "Spider-Man",
+    "tmdbId": 557,
+    "features": [0.3, 0.5, 0.9, 0.4, 0.6, 0.2, 0.8, 0.7]
+  },
+  {
+    "id": 8,
+    "title": "Tangled",
+    "tmdbId": 38757,
+    "features": [0.2, 0.8, 0.3, 0.7, 0.5, 0.9, 0.4, 0.6]
+  },
+  {
+    "id": 9,
+    "title": "Avengers: Age of Ultron",
+    "tmdbId": 99861,
+    "features": [0.8, 0.2, 0.7, 0.6, 0.4, 0.3, 0.9, 0.5]
+  },
+  {
+    "id": 10,
+    "title": "Harry Potter and the Half-Blood Prince",
+    "tmdbId": 767,
+    "features": [0.6, 0.4, 0.2, 0.8, 0.9, 0.5, 0.3, 0.7]
+  },
+  {
+    "id": 11,
+    "title": "The Lion King",
+    "tmdbId": 8587,
+    "features": [0.7, 0.9, 0.5, 0.2, 0.3, 0.8, 0.6, 0.4]
+  },
+  {
+    "id": 12,
+    "title": "Iron Man",
+    "tmdbId": 1726,
+    "features": [0.5, 0.3, 0.8, 0.4, 0.7, 0.6, 0.2, 0.9]
+  },
+  {
+    "id": 13,
+    "title": "Inception",
+    "tmdbId": 27205,
+    "features": [0.9, 0.6, 0.3, 0.7, 0.2, 0.4, 0.8, 0.5]
+  },
+  {
+    "id": 14,
+    "title": "The Matrix",
+    "tmdbId": 603,
+    "features": [0.8, 0.5, 0.6, 0.9, 0.3, 0.7, 0.4, 0.2]
+  },
+  {
+    "id": 15,
+    "title": "Jurassic Park",
+    "tmdbId": 329,
+    "features": [0.4, 0.7, 0.9, 0.3, 0.5, 0.2, 0.6, 0.8]
+  }
+]
